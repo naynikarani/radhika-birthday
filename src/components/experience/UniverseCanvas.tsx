@@ -80,10 +80,12 @@ function BloomPostProcessing({ enabled }: { enabled: boolean }) {
   }, [pipeline]);
 
   useFrame(() => {
-    if (pipeline) {
-      pipeline.composer.render();
-    }
-  }, 1);
+  if (pipeline) {
+    pipeline.composer.render();
+  } else {
+    gl.render(scene, camera);
+  }
+}, 1);
 
   return null;
 }
@@ -196,7 +198,7 @@ export function UniverseCanvas({
           </>
         )}
 
-        <BloomPostProcessing enabled={capabilities.bloomEnabled} />
+        <BloomPostProcessing enabled={false} />
       </Canvas>
     </div>
   );

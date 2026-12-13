@@ -20,7 +20,7 @@ export const MEMORIES: readonly MemoryItem[] = [
     title: 'A Quiet Spark',
     subtitle: 'Right before the laughter spills',
     caption:
-      '[Editable caption] A candid little pause caught between smiles—soft, warm, and full of light.',
+      'A candid little pause caught between smiles—soft, warm, and full of light.',
     position: [-2.85, -0.22, 0.35],
     rotation: [0.03, 0.24, -0.03],
     accentColor: '#f3c6d8',
@@ -33,7 +33,7 @@ export const MEMORIES: readonly MemoryItem[] = [
     title: 'Drifting in Light',
     subtitle: 'Grace suspended in the breeze',
     caption:
-      '[Editable caption] Motion turned into poetry—effortless poise and warmth glowing in the afternoon air.',
+      'Motion turned into poetry—effortless poise and warmth glowing in the afternoon air.',
     position: [-0.95, 0.14, -0.65],
     rotation: [-0.02, 0.1, 0.02],
     accentColor: '#c9b9f1',
@@ -46,7 +46,7 @@ export const MEMORIES: readonly MemoryItem[] = [
     title: 'Gentle Radiance',
     subtitle: 'A quiet presence that warms every room',
     caption:
-      '[Editable caption] Stillness and kindness in one frame—timeless, gentle, and unmistakably yours.',
+      'Stillness and kindness in one frame—timeless, gentle, and unmistakably yours.',
     position: [0.95, -0.16, -0.45],
     rotation: [0.02, -0.1, -0.02],
     accentColor: '#e9d2a5',
@@ -59,7 +59,7 @@ export const MEMORIES: readonly MemoryItem[] = [
     title: 'Unfiltered Laughter',
     subtitle: 'The brightest kind of happiness',
     caption:
-      '[Editable caption] May this new year bring endless mornings and evenings filled with laughter just like this.',
+      'May this new year bring endless mornings and evenings filled with laughter just like this.',
     position: [2.85, 0.08, 0.3],
     rotation: [-0.03, -0.24, 0.03],
     accentColor: '#f7d7c4',

@@ -67,6 +67,7 @@ export function CursorRibbon({ enabled }: CursorRibbonProps) {
   }, [geometry]);
 
   const workingVecRef = useRef(new THREE.Vector3());
+  const targetVecRef = useRef(new THREE.Vector3());
 
   useFrame((state) => {
     if (!enabled || !hasMovedRef.current) return;
@@ -74,13 +75,14 @@ export function CursorRibbon({ enabled }: CursorRibbonProps) {
     if (!(posAttr instanceof THREE.BufferAttribute)) return;
 
     const workingVec = workingVecRef.current;
+    const target = targetVecRef.current;
     const trailCoords = trailCoordsRef.current;
 
     // Unproject cursor onto a soft depth plane 5.2 units ahead of the camera
     workingVec.set(pointerNdcRef.current.x, pointerNdcRef.current.y, 0.5);
     workingVec.unproject(camera);
     const dir = workingVec.sub(camera.position).normalize();
-    const target = camera.position.clone().add(dir.multiplyScalar(5.2));
+    target.copy(camera.position).addScaledVector(dir, 5.2);
 
     const head = trailCoords[0]!;
     head.lerp(target, 0.35);
